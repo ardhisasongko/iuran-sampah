@@ -1,0 +1,62 @@
+/* Kartu Statistik & Detail per Bulan — mengikuti maket v3 */
+.kartu-statistik {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 1px 4px rgba(13, 79, 110, 0.12);
+  padding: 14px 16px;
+  margin-top: 12px;
+}
+
+.statistik-judul {
+  font-size: 16.5px;
+  font-weight: 800;
+  color: #0d4f6e;
+  margin-bottom: 6px;
+}
+
+.statistik-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 2px;
+  border-top: 1px solid #e3ecee;
+  font-size: 13.5px;
+}
+
+.statistik-row:first-child {
+  border-top: none;
+}
+
+.statistik-bln {
+  font-weight: 700;
+  color: #37474d;
+  min-width: 86px;
+}
+
+.statistik-tag {
+  display: block;
+  font-size: 9.5px;
+  font-weight: 800;
+  color: #b45309;
+  text-transform: uppercase;
+}
+
+.statistik-wrg {
+  color: #607d85;
+  flex: 1;
+}
+
+.statistik-rp {
+  font-weight: 700;
+  color: #0d4f6e;
+  white-space: nowrap;
+}
+
+.statistik-row.ini {
+  background: #e0f2f5;
+  border-radius: 8px;
+  padding-left: 6px;
+  padding-right: 6px;
+  border-top-color: transparent;
+}

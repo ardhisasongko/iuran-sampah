@@ -1,0 +1,243 @@
+/* Empat kartu statistik + kartu progres + kartu Bulan Ini + kartu
+   konfirmasi — warna toska, mengikuti maket v3 yang disetujui */
+.gridstat {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.stat {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 1px 4px rgba(13, 79, 110, 0.12);
+  padding: 12px 14px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-width: 0;
+}
+
+.stat-ic {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+  flex-shrink: 0;
+}
+
+.ic-total {
+  background: #e0f2f5;
+}
+
+.ic-sudah {
+  background: #dcfce7;
+}
+
+.ic-belum {
+  background: #fef3c7;
+}
+
+.ic-persen {
+  background: #e0f2fe;
+}
+
+.stat-teks {
+  min-width: 0;
+}
+
+.stat-lb {
+  font-size: 11.5px;
+  color: #607d85;
+}
+
+.stat-vl {
+  font-size: 16.5px;
+  font-weight: 800;
+  color: #0d4f6e;
+  white-space: nowrap;
+}
+
+.stat-unit {
+  font-size: 12px;
+  font-weight: 400;
+}
+
+/* Di layar lebar keempat kartu statistik sebaris */
+@media (min-width: 1024px) {
+  .gridstat {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Kartu progres kelunasan */
+.kartu-progres {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 1px 4px rgba(13, 79, 110, 0.12);
+  padding: 12px 14px;
+  margin-bottom: 12px;
+}
+
+.progres-lb {
+  font-size: 12px;
+  color: #607d85;
+  margin-bottom: 6px;
+}
+
+.progres-bar {
+  background: #e0eef1;
+  border-radius: 99px;
+  height: 10px;
+  overflow: hidden;
+}
+
+.progres-bar i {
+  display: block;
+  background: #1a7a8c;
+  height: 100%;
+  border-radius: 99px;
+}
+
+/* Kartu Bulan Ini */
+.kartu-bulan-ini {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 1px 4px rgba(13, 79, 110, 0.12);
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.bulan-ini-label {
+  font-size: 16.5px;
+  font-weight: 800;
+  color: #0d4f6e;
+}
+
+.bulan-ini-value {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0d4f6e;
+  margin-top: 4px;
+}
+
+.bulan-ini-terkumpul {
+  font-size: 13.5px;
+  font-weight: 400;
+  color: #607d85;
+}
+
+.bulan-ini-bar {
+  height: 10px;
+  background: #e0eef1;
+  border-radius: 99px;
+  overflow: hidden;
+  margin-top: 9px;
+}
+
+.bulan-ini-bar i {
+  display: block;
+  height: 100%;
+  background: #1a7a8c;
+  border-radius: 99px;
+}
+
+.bulan-ini-sub {
+  font-size: 14px;
+  color: #37474d;
+  margin-top: 7px;
+  line-height: 1.45;
+}
+
+/* Kartu konfirmasi pembayaran */
+.kartu-konfirmasi {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 1px 4px rgba(13, 79, 110, 0.12);
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.konf-judul {
+  font-size: 16.5px;
+  font-weight: 800;
+  color: #0d4f6e;
+}
+
+.konf-input {
+  width: 100%;
+  margin-top: 10px;
+  padding: 11px 12px;
+  font-size: 16px;
+  border: 1.5px solid #c9d8dc;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #111827;
+}
+
+.konf-kurang {
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #dc2626;
+}
+
+.konf-btn {
+  display: block;
+  margin-top: 12px;
+  background: #22c55e;
+  color: #ffffff;
+  border-radius: 12px;
+  padding: 12px 6px;
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+}
+
+.konf-btn:active {
+  background: #16a34a;
+}
+
+.konf-nama-wrap {
+  position: relative;
+}
+
+.konf-saran {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 30;
+  background: #ffffff;
+  border: 1.5px solid #c9d8dc;
+  border-radius: 10px;
+  margin-top: 4px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(13, 79, 110, 0.18);
+}
+
+.konf-saran-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 11px 12px;
+  font-size: 15.5px;
+  background: #ffffff;
+  border: none;
+  border-top: 1px solid #eef3f4;
+  color: #111827;
+  cursor: pointer;
+}
+
+.konf-saran-item:first-child {
+  border-top: none;
+}
+
+.konf-saran-item:hover {
+  background: #e0f2f5;
+}

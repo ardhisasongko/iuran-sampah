@@ -1,0 +1,235 @@
+/* Tabel pembayaran — warna toska, mengikuti maket yang disetujui */
+.payment-table-container {
+  margin-top: 4px;
+}
+
+.no-result {
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px 16px;
+  text-align: center;
+  font-size: 15px;
+  color: #607d85;
+  box-shadow: 0 1px 4px rgba(13, 79, 110, 0.12);
+}
+
+/* Tombol kuartal besar (HP) */
+.quarter-nav {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.quarter-btn {
+  padding: 10px 2px;
+  border-radius: 10px;
+  border: 1.5px solid #1a7a8c;
+  background: #fff;
+  color: #1a7a8c;
+  font-weight: 700;
+  font-size: 13.5px;
+  cursor: pointer;
+}
+
+.quarter-btn.active {
+  background: #1a7a8c;
+  color: #fff;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 1px 4px rgba(13, 79, 110, 0.12);
+}
+
+.payment-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.payment-table th {
+  background: #0d4f6e;
+  color: #fff;
+  font-size: 13px;
+  padding: 9px 6px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.payment-table th.tahun-header {
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.payment-table th .ini-label {
+  display: block;
+  font-size: 9.5px;
+  color: #ffd54f;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.payment-table td {
+  padding: 9px 6px;
+  border-top: 1px solid #e3ecee;
+  text-align: center;
+  vertical-align: top;
+}
+
+.sticky-col {
+  position: sticky;
+  background: #fff;
+  z-index: 2;
+}
+
+thead .sticky-col {
+  background: #0d4f6e;
+  z-index: 3;
+}
+
+.no-col {
+  left: 0;
+  width: 34px;
+  min-width: 34px;
+  text-align: center;
+}
+
+.nama-col {
+  left: 34px;
+  text-align: left !important;
+  min-width: 150px;
+  box-shadow: 6px 0 8px -6px rgba(13, 79, 110, 0.35);
+}
+
+.nama-text {
+  display: block;
+  font-size: 13.5px;
+  color: #1f2937;
+  overflow-wrap: break-word;
+}
+
+.kurang-note {
+  display: block;
+  font-size: 11.5px;
+  color: #c62828;
+  margin-top: 1px;
+}
+
+.kurang-note.lunas-note {
+  color: #1a7a8c;
+  font-weight: 700;
+}
+
+.payment-cell.lunas {
+  background: #e0f2f5;
+  color: #1a7a8c;
+  font-weight: 800;
+}
+
+.payment-cell.belum-lunas {
+  color: #b0bec5;
+}
+
+.total-cell {
+  font-weight: 800;
+  color: #0d4f6e;
+  white-space: nowrap;
+}
+
+.summary-row td {
+  background: #eef6f7;
+  font-weight: 700;
+  border-top: 2px solid #0d4f6e;
+}
+
+.summary-label {
+  background: #eef6f7 !important;
+  text-align: left !important;
+  color: #0d4f6e;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.summary-amount {
+  font-size: 13px;
+  color: #0d4f6e;
+  white-space: nowrap;
+}
+
+.summary-count {
+  font-size: 11px;
+  color: #607d85;
+  font-weight: 400;
+}
+
+.summary-count-mobile {
+  font-size: 14px;
+  font-weight: 800;
+  color: #0d4f6e;
+}
+
+.summary-count-label {
+  display: block;
+  font-size: 10px;
+  font-weight: 400;
+  color: #607d85;
+}
+
+.grand-total {
+  color: #0d4f6e;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+/* HP: kepala tabel ikut menempel tepat di bawah kotak pencarian yang
+   juga menempel, supaya warga tidak kehilangan patokan bulan saat
+   menggeser tabel panjang. Wadah tabel tidak lagi jadi kotak gulir
+   sendiri di HP (tabel muat selebar layar) agar posisi sticky kepala
+   tabel bekerja mengikuti guliran halaman. */
+@media (max-width: 640px) {
+  .table-wrapper {
+    overflow-x: visible;
+  }
+
+  .payment-table thead th {
+    position: sticky;
+    /* 10px (posisi tempel kotak cari) + 50px (tinggi kotak cari) —
+       kepala tabel menempel rata tepat di bawah kotak pencarian */
+    top: 60px;
+    z-index: 40;
+  }
+
+  .payment-table thead th:first-child {
+    border-top-left-radius: 14px;
+  }
+
+  .payment-table thead th:last-child {
+    border-top-right-radius: 14px;
+  }
+
+  .summary-row td:first-child {
+    border-bottom-left-radius: 14px;
+  }
+
+  .summary-row td:last-child {
+    border-bottom-right-radius: 14px;
+  }
+}
+
+@media (min-width: 641px) {
+  .payment-table {
+    font-size: 13.5px;
+  }
+  .payment-table td {
+    padding: 8px 4px;
+  }
+  .nama-col {
+    min-width: 180px;
+  }
+  .nama-text {
+    font-size: 14px;
+  }
+}
