@@ -105,6 +105,9 @@ function App() {
       `Terkumpul: *${formatRupiahRingkas(terkumpul)}*`,
       `Total tagihan bulan ini: ${formatRupiahRingkas(totalTagihan)}`,
       `Belum bayar: ${belum} warga (${formatRupiahRingkas(totalTagihan - terkumpul)})`,
+      '',
+      'Lihat lengkapnya di sini:',
+      'https://iuran-sampah.pages.dev/?v=2',
     ];
     return baris.join('\n');
   }, [wargaList, payments, bulanIni]);
