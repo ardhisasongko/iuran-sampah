@@ -143,20 +143,16 @@ function RingkasanKas({ wargaList, payments }) {
           <div className='stat-ic ic-sudah'>✅</div>
           <div className='stat-teks'>
             <div className='stat-lb'>Sudah Bayar</div>
-            <div className='stat-vl'>
-              {formatAngka(statistik.sudah)}{' '}
-              <span className='stat-unit'>transaksi</span>
-            </div>
+            <div className='stat-vl'>{formatAngka(statistik.sudah)}</div>
+            <div className='stat-un'>transaksi</div>
           </div>
         </div>
         <div className='stat'>
           <div className='stat-ic ic-belum'>⏳</div>
           <div className='stat-teks'>
             <div className='stat-lb'>Belum Bayar</div>
-            <div className='stat-vl'>
-              {formatAngka(statistik.belum)}{' '}
-              <span className='stat-unit'>transaksi</span>
-            </div>
+            <div className='stat-vl'>{formatAngka(statistik.belum)}</div>
+            <div className='stat-un'>transaksi</div>
           </div>
         </div>
         <div className='stat'>
